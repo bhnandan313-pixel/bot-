@@ -1,0 +1,10 @@
+# Secrets
+.env
+
+# Environments / caches
+.venv/
+__pycache__/
+*.pyc
+
+# Debug frame dumps
+debug/

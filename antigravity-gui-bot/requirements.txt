@@ -1,0 +1,15 @@
+# Agent orchestration (local runtime binary ships in the PyPI wheel)
+google-antigravity
+
+# Screen capture + image buffers
+mss>=9.0.1
+Pillow>=10.0.0
+
+# Physical cursor control
+pyautogui>=0.9.54
+
+# Vision parser transport (local OmniParser server)
+requests>=2.31.0
+
+# Configuration
+python-dotenv>=1.0.0
